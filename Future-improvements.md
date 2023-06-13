@@ -1,6 +1,3 @@
-
-## Improvements.
-
 ### AnalogOut Parameter values.
 ### String Reverb.
 
